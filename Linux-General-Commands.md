@@ -11,6 +11,18 @@ scp user@remotehost:/remotedir/file1 /path/to/local/file1
 scp -r user@remotehost:/remotedir .
 ```
 
+## Zip / Unzip
+```
+#Compactar archivo a tar.bz2
+tar -c carpeta_a_compactar | bzip2 > carpeta_compactada.tar.bz2
+
+#Descompactar archivo a tar.bz2
+tar jvxf archivo_a_descompactar.tar.bz2
+
+#Descompactar un archivo en ''.tar.gz''
+tar -zxvf archivo_a_descompactar.tar.gz
+```
+
 ## Ownership and permission:
 
 ```
@@ -55,19 +67,6 @@ df -i --total
 ```
 #va mostrando lo nuevo que se le añade a fichero.log
 tail -f fichero.log
-```
-
-## Para compactar/descompactar
-
-```
-#Compactar archivo a tar.bz2
-tar -c carpeta_a_compactar | bzip2 > carpeta_compactada.tar.bz2
-
-#Descompactar archivo a tar.bz2
-tar jvxf archivo_a_descompactar.tar.bz2
-
-#Descompactar un archivo en ''.tar.gz''
-tar -zxvf archivo_a_descompactar.tar.gz
 ```
 
 ## Para ver todas las interfaces de red
