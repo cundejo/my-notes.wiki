@@ -21,4 +21,7 @@ git reset
 
 # remove all from stash
 git stash clear
+
+# force to ask password again
+git config credential.helper store
 ```
