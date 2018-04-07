@@ -18,9 +18,6 @@ tar -c carpeta_a_compactar | bzip2 > carpeta_compactada.tar.bz2
 
 #Descompactar archivo a tar.bz2
 tar jvxf archivo_a_descompactar.tar.bz2
-
-#Descompactar un archivo en ''.tar.gz''
-tar -zxvf archivo_a_descompactar.tar.gz
 ```
 
 ## Ownership and permission:
