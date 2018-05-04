@@ -17,7 +17,8 @@ git merge origin/master
 git rebase origin/master
 
 # unstage all the fields
-git reset
+git reset --hard
+git clean -d -f
 
 # remove all from stash
 git stash clear
