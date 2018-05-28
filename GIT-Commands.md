@@ -1,4 +1,6 @@
 ```
+git checkout -b HCM- master-18.3
+
 # create branch from master
 git checkout -b branch_name master
 
