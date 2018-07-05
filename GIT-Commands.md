@@ -1,5 +1,5 @@
 ```
-git checkout -b HCM- master-18.3
+git checkout -b HCM- upstream/master
 
 # create branch from master
 git checkout -b branch_name master
