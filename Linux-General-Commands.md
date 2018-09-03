@@ -1,3 +1,10 @@
+## Permissions and ownership
+
+```
+chmod -R 777 file
+chown -R someuser:somegroup file
+```
+
 ## Copying files and directories using scp
 
 ```
