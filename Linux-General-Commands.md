@@ -2,7 +2,8 @@
 
 ```
 chmod -R 777 file
-chown -R someuser:somegroup file
+chown -R someuser:somegroup /path
+chown -R user: /path # change owner but no group owner
 ```
 
 ## Copying files and directories using scp
@@ -25,16 +26,6 @@ tar -c carpeta_a_compactar | bzip2 > carpeta_compactada.tar.bz2
 
 #Descompactar archivo a tar.bz2
 tar jvxf archivo_a_descompactar.tar.bz2
-```
-
-## Ownership and permission:
-
-```
-# change owner
-chown -R user:group /path
-
-# change owner but no group owner
-chown -R user: /path
 ```
 
 ## Deleting all recursive
