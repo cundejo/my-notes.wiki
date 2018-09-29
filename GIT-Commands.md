@@ -27,4 +27,8 @@ git stash clear
 
 # force to ask password again
 git config credential.helper store
+
+# define user and email globally
+git config --global user.name "Oliver Sosa"
+git config --global user.email "cundejo85@gmail.com"
 ```
