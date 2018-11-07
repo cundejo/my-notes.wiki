@@ -1,4 +1,5 @@
 ```
+git checkout -b HCM- upstream/release
 git checkout -b HCM- upstream/master
 
 # create branch from master
