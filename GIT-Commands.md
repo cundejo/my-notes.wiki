@@ -19,9 +19,11 @@ git merge origin/master
 # rebase
 git rebase origin/master
 
+# delete untracked files and directories
+git clean -fd
+
 # unstage all the fields
 git reset --hard
-git clean -d -f
 
 # remove all from stash
 git stash clear
