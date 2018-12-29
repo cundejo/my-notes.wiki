@@ -119,3 +119,9 @@ kernel /boot/vmlinuz-3.0.0-20-generic root=/dev/sda1
 initrd /boot/initrd-3.0.0-20-generic
 boot
 ```
+
+## KDE restart
+```
+killall plasmashell
+kstart plasmashell
+```
