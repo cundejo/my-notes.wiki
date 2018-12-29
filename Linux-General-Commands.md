@@ -122,6 +122,6 @@ boot
 
 ## KDE restart
 ```
-killall plasmashell
-kstart plasmashell
+sudo kquitapp5 plasmashell
+sudo kstart5 plasmashell
 ```
