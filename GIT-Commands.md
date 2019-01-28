@@ -34,4 +34,9 @@ git config credential.helper store
 # define user and email globally
 git config --global user.name "Oliver Sosa"
 git config --global user.email "cundejo85@gmail.com"
+
+# Rename remote and add new one
+git remote rename origin upstream
+git remote add origin URL_DE_TU_FORK
+git remote set-url --push upstream no_push
 ```
