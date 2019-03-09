@@ -1,3 +1,8 @@
+## Know Ubbuntu version
+```
+lsb_release -a
+```
+
 ```
 sudo sshfs -p 2223 -o uid=1000,gid=1000,allow_other devacct@10.20.2.85:C:\\Projects\\hr-frontend /home/oliver/hr-frontend
 ```
