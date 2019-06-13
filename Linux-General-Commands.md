@@ -3,10 +3,6 @@
 lsb_release -a
 ```
 
-```
-sudo sshfs -p 2223 -o uid=1000,gid=1000,allow_other devacct@10.20.2.85:C:\\Projects\\hr-frontend /home/oliver/hr-frontend
-```
-
 ## Permissions and ownership
 
 ```
@@ -30,17 +26,16 @@ scp -r user@remotehost:/remotedir .
 
 ## Zip / Unzip
 ```
-#Compactar archivo a tar.bz2
-tar -c carpeta_a_compactar | bzip2 > carpeta_compactada.tar.bz2
+#Zip
+tar -c folder | bzip2 > folder.tar.bz2
 
-#Descompactar archivo a tar.bz2
-tar jvxf archivo_a_descompactar.tar.bz2
+#Unzip
+tar jvxf file.tar.bz2
 ```
 
-## Deleting all recursive
-
+## Webstorm command
 ```
-rm -rf /path/*
+/usr/bin/bash -l -i -c /opt/WebStorm-191.7479.14/bin/webstorm.sh
 ```
 
 ## Redirection Operators ''>'' and ''>>''
