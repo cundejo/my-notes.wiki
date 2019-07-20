@@ -1,4 +1,4 @@
-## Know Ubbuntu version
+## Know Linux version
 ```
 lsb_release -a
 ```
@@ -35,7 +35,7 @@ tar jvxf file.tar.bz2
 
 ## Webstorm command
 ```
-/usr/bin/bash -l -i -c /opt/WebStorm-191.7479.14/bin/webstorm.sh
+/usr/bin/bash -l -i -c "/opt/WebStorm-191.7479.14/bin/webstorm.sh"
 ```
 
 ## Redirection Operators ''>'' and ''>>''
