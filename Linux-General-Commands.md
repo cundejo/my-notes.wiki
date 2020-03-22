@@ -11,6 +11,12 @@ chown -R someuser:somegroup /path
 chown -R user: /path # change owner but no group owner
 ```
 
+## Systemctl
+```
+sudo systemctl status mysql
+```
+
+
 ## Copying files and directories using scp
 
 ```
@@ -120,8 +126,3 @@ initrd /boot/initrd-3.0.0-20-generic
 boot
 ```
 
-## KDE restart
-```
-sudo kquitapp5 plasmashell
-sudo kstart5 plasmashell
-```
